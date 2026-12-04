@@ -2,175 +2,70 @@
   "schema": "kubikal_asset_manifest_v1",
   "target_repo": "cfpages-evelinaquinta/Kubikal.id",
   "source_origin": "https://wp3.codev.id",
-  "restored_count": 24,
+  "restored_count": 9,
   "restored": [
     {
-      "path": "wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.eot",
-      "source": "https://wp3.codev.id/wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.eot?5.54.0",
-      "bytes": 241948,
-      "sha256": "370b9a40e0ede1998a6216a71aa1758aad364501e8d49e4d6a48fd045c60f56f",
-      "blob_sha": "57fa87747750a6a728ab7bbbe328375d1c495e00"
+      "path": "wp-content/plugins/elementor/assets/css/conditionals/e-swiper.min.css",
+      "source": "https://wp3.codev.id/wp-content/plugins/elementor/assets/css/conditionals/e-swiper.min.css?ver=4.3.3",
+      "bytes": 5486,
+      "sha256": "196f351ce1a780302b50e7b2404023102d7f555aa518d62ec678829c4b7b1185",
+      "blob_sha": "016bb373b31205091cc833d6d4d0bc6fb944b185"
     },
     {
-      "path": "wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.svg",
-      "source": "https://wp3.codev.id/wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.svg?5.54.0",
-      "bytes": 372813,
-      "sha256": "634665000157e91c48a30f38dd154f101a7e18667b975e990cf76be6926e48b3",
-      "blob_sha": "4c154f12f2316b24befe132b5155367ee8479c77"
+      "path": "wp-content/plugins/elementor/assets/css/widget-google_maps.min.css",
+      "source": "https://wp3.codev.id/wp-content/plugins/elementor/assets/css/widget-google_maps.min.css?ver=4.3.3",
+      "bytes": 261,
+      "sha256": "dd9c588958cd66eaa59d336088d86e5d49f01de8c6350b076741a7f23c50b6ed",
+      "blob_sha": "50be2fb2c1b530982fd14b3760f01d6d37b5ce92"
     },
     {
-      "path": "wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.ttf",
-      "source": "https://wp3.codev.id/wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.ttf?5.54.0",
-      "bytes": 241788,
-      "sha256": "1885a4223aca0f98da9bee90da6f9e450680ede9c6e6c06863507d48499e6d45",
-      "blob_sha": "d80b801a1d41f8df8a389ea61cbf37f060777092"
+      "path": "wp-content/plugins/elementor/assets/css/widget-image-box.min.css",
+      "source": "https://wp3.codev.id/wp-content/plugins/elementor/assets/css/widget-image-box.min.css?ver=4.3.3",
+      "bytes": 1657,
+      "sha256": "7738ac41dae333c277ec1132c7ffa496457af424a623cbf02b56fea00adaaf1a",
+      "blob_sha": "27d3f619bf76396b87ba352b0196d06018387868"
     },
     {
-      "path": "wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.woff2",
-      "source": "https://wp3.codev.id/wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.woff2?5.54.0",
-      "bytes": 108152,
-      "sha256": "1d7ab8c66c7fbbf2059cc927b4a2533de146e2cd05179763a55a00e85721b4bc",
-      "blob_sha": "7a40395cb24d773e53fec4d8d0c141e603b1069a"
+      "path": "wp-content/plugins/elementor/assets/css/widget-image-carousel.min.css",
+      "source": "https://wp3.codev.id/wp-content/plugins/elementor/assets/css/widget-image-carousel.min.css?ver=4.3.3",
+      "bytes": 342,
+      "sha256": "26da5f73e4bb1559c1f4865fa414fed4630a978addcb437dca43c5392a42e564",
+      "blob_sha": "a992cd6a4d8c52984c5ed72e08a6f621d2adf5da"
     },
     {
-      "path": "wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.woff",
-      "source": "https://wp3.codev.id/wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.woff?5.54.0",
-      "bytes": 133464,
-      "sha256": "37d6c42f4c2ba9b39cdb6235983e896e0429a956999416f82c7edb77d4f149ae",
-      "blob_sha": "a45938c593bb67f89003c1e08bd84fb980c91cae"
+      "path": "wp-content/plugins/elementor/assets/css/widget-spacer.min.css",
+      "source": "https://wp3.codev.id/wp-content/plugins/elementor/assets/css/widget-spacer.min.css?ver=4.3.3",
+      "bytes": 1793,
+      "sha256": "808a659eb4e85607c6efe022bff149c3076853c5570a322bd35e5e8cb9458904",
+      "blob_sha": "48798140143707f44e909b4677da8e6fb1e14b89"
     },
     {
-      "path": "wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.eot",
-      "source": "https://wp3.codev.id/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.eot",
-      "bytes": 151556,
-      "sha256": "52633a4bd205e19c3cd09c8d2ee281557bc6242a99e7f69cad6c49a4d1fa9c06",
-      "blob_sha": "9f6d99106eca43fffdb38f186bd30bb7f8cdafdc"
+      "path": "wp-content/plugins/elementor/assets/css/widget-video.min.css",
+      "source": "https://wp3.codev.id/wp-content/plugins/elementor/assets/css/widget-video.min.css?ver=4.3.3",
+      "bytes": 1243,
+      "sha256": "a70523cb50408132c72e2c22c692e9622fb1038894c74485609e9e7e08492387",
+      "blob_sha": "56ab565053616f389a452e409796b571fa6a0fa3"
     },
     {
-      "path": "wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.svg",
-      "source": "https://wp3.codev.id/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.svg",
-      "bytes": 749223,
-      "sha256": "5accc59868cdb3e81386c2f325823e8a82ce3b553912e2d43fb9abb4cd5a1e94",
-      "blob_sha": "e84fe4966024481f5b67a44289ec688342f2bb3c"
+      "path": "wp-content/plugins/elementor/assets/lib/swiper/v8/css/swiper.min.css",
+      "source": "https://wp3.codev.id/wp-content/plugins/elementor/assets/lib/swiper/v8/css/swiper.min.css?ver=8.4.5",
+      "bytes": 16471,
+      "sha256": "c57e64fcb72bddafa9c38de574441c3e69ac6c961df96b0cad34da83658bd196",
+      "blob_sha": "11bd9edfbe00e766c4a2b9f0c4ce4df67ec159a7"
     },
     {
-      "path": "wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.ttf",
-      "source": "https://wp3.codev.id/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.ttf",
-      "bytes": 151368,
-      "sha256": "7c6ce17d6e55fb2b5267880fd0939c7e2be6de99bb57fa56a7fe2f40146c0137",
-      "blob_sha": "59e183de6071b0912fce09380d1e40d6d0744de3"
+      "path": "wp-content/plugins/elementor/assets/lib/swiper/v8/swiper.min.js",
+      "source": "https://wp3.codev.id/wp-content/plugins/elementor/assets/lib/swiper/v8/swiper.min.js?ver=8.4.5",
+      "bytes": 143709,
+      "sha256": "2ac3af00c283c0b2ae6108fa83a2053e51274a2a812fb063916cbe19bc4f96b5",
+      "blob_sha": "4d3b031d130f1268a5ae307f2e6cfcef19ac3b8d"
     },
     {
-      "path": "wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.woff",
-      "source": "https://wp3.codev.id/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.woff",
-      "bytes": 97804,
-      "sha256": "284ec4299d1c93376385ef74c2aeaf7af4e1c6e63f5163a5e1e85ab4c5c79d76",
-      "blob_sha": "8ad41e7f2e086a25d7f0e6096e6753c7c54f7188"
-    },
-    {
-      "path": "wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.woff2",
-      "source": "https://wp3.codev.id/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.woff2",
-      "bytes": 81612,
-      "sha256": "6b2680fab784d245cbb23d3b51e8d18740e8fc1c7c1c8eadcf0b2b7612125ff8",
-      "blob_sha": "a5876f37e60649a00f6403f4db74df2462734779"
-    },
-    {
-      "path": "wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.eot",
-      "source": "https://wp3.codev.id/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.eot",
-      "bytes": 34034,
-      "sha256": "cf83ffb8cf0023bd439dfdd5d02f1954b6ee027e85897d6cfc5f90bbca9ec1d2",
-      "blob_sha": "fae180dacc52937c1d6a24636431663d6754fef5"
-    },
-    {
-      "path": "wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.svg",
-      "source": "https://wp3.codev.id/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.svg",
-      "bytes": 144714,
-      "sha256": "2326849b6c3dfa217a0e9ecaec9553c910a4e2987c87315c85073d2b95a484f3",
-      "blob_sha": "9dba8c340bf81622be7b48a7a3546869bfb851d4"
-    },
-    {
-      "path": "wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.ttf",
-      "source": "https://wp3.codev.id/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.ttf",
-      "bytes": 33736,
-      "sha256": "c651b8a67d3193206f622c3c3b0fbca4a2f2727108c4212b52c1e2a2e84c9b31",
-      "blob_sha": "d1ac9ba1169e4076832034c5585e1c5bf9d6f83c"
-    },
-    {
-      "path": "wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.woff",
-      "source": "https://wp3.codev.id/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.woff",
-      "bytes": 16276,
-      "sha256": "14c9db4ff87fde08f67b0a69dd594bab6d87174812a0dbd34c59833bfed8cc0e",
-      "blob_sha": "e9f54b13d5e925602e04501415ced4bc0bc881d2"
-    },
-    {
-      "path": "wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.woff2",
-      "source": "https://wp3.codev.id/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.woff2",
-      "bytes": 13276,
-      "sha256": "8afc6e5e842baab16010c2ce6fcf48ec4ded8e1579a37c1f1bc027e120d04951",
-      "blob_sha": "9df490e8cfdd75704d31f518caf76ab34494b124"
-    },
-    {
-      "path": "wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.eot",
-      "source": "https://wp3.codev.id/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.eot",
-      "bytes": 203030,
-      "sha256": "75a761159ae266c5332a4f266e07a5543712ffb76ee0260b07782195c04dc364",
-      "blob_sha": "afe315244f6dae3beda0159693d25a6e0466dd90"
-    },
-    {
-      "path": "wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.svg",
-      "source": "https://wp3.codev.id/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.svg",
-      "bytes": 918991,
-      "sha256": "fa498fb2596a5235c5c86d7b68a7fbe76e9855c01af4b0e5ab41c41047c648e0",
-      "blob_sha": "dce459d0e5a832b08688e2331557535d60d8a171"
-    },
-    {
-      "path": "wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.ttf",
-      "source": "https://wp3.codev.id/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.ttf",
-      "bytes": 202744,
-      "sha256": "3d06af1f31cd83ace7a265a014b8fb5dee15770ecac8f7a55555190e627e03c2",
-      "blob_sha": "f33e8162997aaa9da582aa81428ee87aa48953a6"
-    },
-    {
-      "path": "wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.woff",
-      "source": "https://wp3.codev.id/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.woff",
-      "bytes": 101652,
-      "sha256": "74edc18b67c487e32f181719fdb347e2e77020744651f446e9acd7bd6821e2e7",
-      "blob_sha": "73c1a4d5d156b6ddc62a7e3eba1c206bd6ad19c8"
-    },
-    {
-      "path": "wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.woff2",
-      "source": "https://wp3.codev.id/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.woff2",
-      "bytes": 78196,
-      "sha256": "d0b4256abed72481585662971262eabee345c19f837af00d7ce24239d3b40eef",
-      "blob_sha": "dc52d954d8d7f62c82cf63236d27093764a3d046"
-    },
-    {
-      "path": "wp-content/plugins/sureforms/assets/css/minified/deps/intl/img/flags.webp",
-      "source": "https://wp3.codev.id/wp-content/plugins/sureforms/assets/css/minified/deps/intl/img/flags.webp",
-      "bytes": 16398,
-      "sha256": "760f6774dabb35d9d7cdfb1c748ffd5e37eacf2c2dd4e750b53e66e3b9246ac7",
-      "blob_sha": "5bf33fc72185f2f9a1f8665bb3b97ad0de658770"
-    },
-    {
-      "path": "wp-content/plugins/sureforms/assets/css/minified/deps/intl/img/flags@2x.webp",
-      "source": "https://wp3.codev.id/wp-content/plugins/sureforms/assets/css/minified/deps/intl/img/flags@2x.webp",
-      "bytes": 38220,
-      "sha256": "d4dbfbd4b6eddde3391e9d0cc240b06f4b14a47ffe5a684731f99ca59861bd82",
-      "blob_sha": "5d9d25459b08db58747fa648b8baab8387e78a6a"
-    },
-    {
-      "path": "wp-content/plugins/sureforms/assets/css/minified/deps/intl/img/globe.webp",
-      "source": "https://wp3.codev.id/wp-content/plugins/sureforms/assets/css/minified/deps/intl/img/globe.webp",
-      "bytes": 514,
-      "sha256": "837a1f6fcf96f4633be7322196f421692f08da9cbd4edae8bce291dffec97f4e",
-      "blob_sha": "d1f2b8528e7557cf708f0b23ab555d366186af3a"
-    },
-    {
-      "path": "wp-content/plugins/sureforms/assets/css/minified/deps/intl/img/globe@2x.webp",
-      "source": "https://wp3.codev.id/wp-content/plugins/sureforms/assets/css/minified/deps/intl/img/globe@2x.webp",
-      "bytes": 1380,
-      "sha256": "23f37b6247b720ea12fb4082e970fca34214586f0f74f6eb1e67fa9698169596",
-      "blob_sha": "168bfa764ea337fac1ffd130213b7e76403d332c"
+      "path": "wp-includes/css/dist/block-library/style.min.css",
+      "source": "https://wp3.codev.id/wp-includes/css/dist/block-library/style.min.css?ver=7.1.4",
+      "bytes": 140829,
+      "sha256": "222ca4216c4f17530a03bf9701410b689d7d9c953c8ddcc9d4e8722d69c348aa",
+      "blob_sha": "3c611ff03a81e453d38d32e6232723e79b1595ad"
     }
   ],
   "skipped": []
